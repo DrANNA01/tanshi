@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanshi Cricket Analyst ™ - Join Channel</title>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1960747597958295');
+fbq('track','PageView');
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;display:flex;justify-content:center;padding:28px 16px}
+.wrap{width:100%;max-width:430px;text-align:center}
+h1{font-size:38px;font-weight:900;line-height:1.15;margin:18px 0 10px}
+.sub{color:#ffc400;font-size:20px;font-weight:800;margin-bottom:24px}
+.btn{display:block;background:linear-gradient(90deg,#8b2bff,#ff009d);color:#fff;text-decoration:none;font-size:24px;font-weight:900;padding:20px 10px;border-radius:999px;box-shadow:0 0 32px rgba(255,0,157,.65);margin:22px 0}
+.box{background:#151515;border:1px solid #2b2b2b;border-radius:16px;padding:16px;margin:12px 0;font-weight:700}
+.disclaimer{color:#999;font-size:14px;line-height:1.5;margin-top:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Tanshi Cricket Analyst ™ 🏏</h1>
+<div class="sub">Cricket Fan Community</div>
+<div class="box">🏆 Match Updates</div>
+<div class="box">⚡ Live Discussion</div>
+<a class="btn" href="https://t.me/+kvV764TY4ixmNDQ1" onclick="joinClick(event)">✈️ JOIN TELEGRAM</a>
+<div class="box">✅ Free To Join</div>
+<p class="disclaimer">Disclaimer: This channel is for information and entertainment purposes only. Results are not guaranteed. 18+ only. Join at your own risk.</p>
+</div>
+<script>
+function joinClick(e){
+  const id = Date.now().toString() + Math.random().toString(36).slice(2);
+  try{ fbq('track','Lead',{},{eventID:id}); }catch(err){}
+  fetch('/api/capi',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({event_id:id}),
+    keepalive:true
+  }).catch(()=>{});
+}
+</script>
+</body>
+</html>
